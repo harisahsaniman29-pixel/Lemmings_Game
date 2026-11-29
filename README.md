@@ -6,15 +6,19 @@ A small digital logic project exploring finite state machines (FSMs), sequential
 
 ## Challenges
 
-### 1. Lemmings 3 – Fall
-- Implement the required Lemming behaviour using a finite state machine.
-- Handle transitions between walking and falling states.
-- Practise sequential logic and state management.
+Lemmings 3
 
-### 2. Lemmings 4 – Bump and Fall
-- Extend the Lemming FSM with additional movement behaviours.
-- Handle collisions and falling conditions.
-- Practise more complex state transitions and control logic.
+- Six-state finite state machine.
+- Walking, falling and digging behaviours.
+- Direction changes based on collision detection.
+- Asynchronous active-high reset.
+
+Lemmings 4
+
+- Seven-state finite state machine, including a terminal SPLAT state.
+- Extends Lemmings 3 with fall-duration tracking.
+- Implements a 5-bit counter to detect fatal falls exceeding the specified threshold.
+- Saturating counter to prevent rollover.
 
 ## Tools & Languages
 
