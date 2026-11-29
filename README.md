@@ -32,12 +32,9 @@ Lemmings 4
 ```text
 hdlbits-lemmings/
 ├── README.md
-├── lemmings3/
-│   ├── lemmings3.v
-│   └── testbench.v
-└── lemmings4/
-    ├── lemmings4.v
-    └── testbench.v
+├── lemmings3.v
+└── lemmings4.v
+   
 ```
 
 ## Purpose
